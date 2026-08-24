@@ -5,27 +5,31 @@ import { motion, useScroll, useSpring, useTransform } from "framer-motion";
 const items = [
     {
         id:1,
-        title:"React Commence",
-        img:"https://images.pexels.com/photos/919073/pexels-photo-919073.jpeg?auto=compress&cs=tinysrgb&w=600",
-        desc:"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ratione magnam rerum nulla alias officia exercitationem. Sed eligendi, officiis non autem modi mollitia natus vitae perferendis debitis esse iure quos dolore.",
+        title:"AI-Tutor System",
+        img:"../public/Ai-tutor.png",
+        desc:"A personalized learning platform that uses AI-driven recommendations to help students manage academic tasks, track progress, and improve their learning.",
+        link:"https://ai-tutoring-system.netlify.app/"
     },
     {
       id:2,
-      title:"Next.js Commence",
-      img:"https://images.pexels.com/photos/4947765/pexels-photo-4947765.jpeg?auto=compress&cs=tinysrgb&w=600",
-      desc:"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ratione magnam rerum nulla alias officia exercitationem. Sed eligendi, officiis non autem modi mollitia natus vitae perferendis debitis esse iure quos dolore.",
+      title:"Task Manager",
+      img:"../public/task.png",
+      desc:"A responsive task management application that allows users to create, organize, track, and complete tasks efficiently.",
+      link: "https://github.com/Tessy215/Task"
   },
   {
     id:3,
-    title:"JS APP",
-    img:"https://images.pexels.com/photos/39853/woman-girl-freedom-happy-39853.jpeg?auto=compress&cs=tinysrgb&w=600",
-    desc:"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ratione magnam rerum nulla alias officia exercitationem. Sed eligendi, officiis non autem modi mollitia natus vitae perferendis debitis esse iure quos dolore.",
+    title:"Portfolio Website",
+    img:"../public/portfolio.png",
+    desc:"A responsive personal portfolio website showcasing my projects, skills, experience, and frontend development work.",
+    link: "#"
 },
 {
   id:4,
-  title:"Music App",
-  img:"https://images.pexels.com/photos/913215/pexels-photo-913215.jpeg?auto=compress&cs=tinysrgb&w=600",
-  desc:"Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ratione magnam rerum nulla alias officia exercitationem. Sed eligendi, officiis non autem modi mollitia natus vitae perferendis debitis esse iure quos dolore.",
+  title:"Travel Landing",
+  img:"../public/soulTravel.png",
+  desc:"A modern and responsive landing page designed to showcase travel destinations, booking features, and user-focused UI design.",
+  link: "https://github.com/Tessy215/landing-page"
 },
 ];
 
@@ -49,7 +53,9 @@ const Single = ({item}) =>{
         <motion.div className="textContainer" style={{y}}>
           <h2 style={{y}}>{item.title}</h2>
           <p>{item.desc}</p>
-          <button>See Demo</button>
+          <a href={item.link}>
+            <button >See Demo</button>
+          </a>
         </motion.div>
       </div>
     </div>

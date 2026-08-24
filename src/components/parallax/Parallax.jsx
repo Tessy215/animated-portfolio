@@ -20,7 +20,7 @@ export const Parallax = ({type}) => {
     style={{
         background:
             type === "services" 
-                ? "linear-gradient(180deg, #111132, #0g0c1d)" 
+                ? "linear-gradient(180deg, #111132, #0c0c1d)" 
                 : "linear-gradient(180deg, #111132, #505064)",
             }}
     >
@@ -31,7 +31,7 @@ export const Parallax = ({type}) => {
         style={{
           y: yBg,
           backgroundImage: `url(${ 
-            type === "services" ? "/planets.png" : "sun.png"
+            type === "services" ? "/planets.png" : "/sun.png"
           })`,
         }}
         ></motion.div>

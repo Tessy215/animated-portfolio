@@ -37,8 +37,8 @@ export const Services = () => {
     >
       <motion.div className="textContainer" variants={variants}>
         <p>
-          I focus on helping on creating beautiful
-          <br /> and user friendly website.
+          I create responsive and interactive
+          <br />website applications.
         </p>
         <hr />
       </motion.div>
@@ -46,56 +46,44 @@ export const Services = () => {
         <div className="title">
           <img src="/people.webp" alt="" />
           <h1>
-            <motion.b whileHover={{color:"orange"}}>Unique</motion.b> Ideas
+            <motion.b whileHover={{color:"orange"}}>Mordern</motion.b> Business.
           </h1>
         </div>
         <div className="title">
           <h1>
-            <motion.b whileHover={{color:"orange"}}>For Your</motion.b> Business.
+            <motion.b whileHover={{color:"orange"}}>Built With</motion.b> React.
           </h1>
-          <button>WHAT WE DO?</button>
+          <button>MY SKILLS</button>
         </div>
       </motion.div>
       <motion.div className="listContainer" variants={variants}>
         <motion.div className="box" whileHover={{backgroundColor: "lightgray", color:"black"}}>
-          <h2>Branding</h2>
+          <h2>React</h2>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrun 
-              Libero enim nisi aliquam consectetur expedita magni eius ex corrupi
-              animi! Ad nam pariatur assumenda quae mollitia Libero repellat 
-              explicabo mairores?
+               Building modern and responsive user interfaces with reusable components.
             </p>
-            <button>Go</button>
+            <button>Frontend</button>
         </motion.div>
         <motion.div className="box" whileHover={{backgroundColor: "lightgray", color:"black"}}>
-          <h2>Branding</h2>
+          <h2>JavaScript</h2>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrun 
-              Libero enim nisi aliquam consectetur expedita magni eius ex corrupi
-              animi! Ad nam pariatur assumenda quae mollitia Libero repellat 
-              explicabo mairores?
+              Creating dynamic and interactive web applications with modern JavaScript.
             </p>
-            <button>Go</button>
+            <button>Programming</button>
         </motion.div>
         <motion.div className="box" whileHover={{backgroundColor: "lightgray", color:"black"}}>
-          <h2>Branding</h2>
+          <h2>HTML & CSS</h2>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrun 
-              Libero enim nisi aliquam consectetur expedita magni eius ex corrupi
-              animi! Ad nam pariatur assumenda quae mollitia Libero repellat 
-              explicabo mairores?
+              Developing accessible and responsive layouts for different screen sizes.
             </p>
-            <button>Go</button>
+            <button>Design</button>
         </motion.div>
         <motion.div className="box" whileHover={{backgroundColor: "lightgray", color:"black"}}>
-          <h2>Branding</h2>
+          <h2>UI/UX</h2>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrun 
-              Libero enim nisi aliquam consectetur expedita magni eius ex corrupi
-              animi! Ad nam pariatur assumenda quae mollitia Libero repellat 
-              explicabo mairores?
+              Designing clean and user-friendly digital experiences.
             </p>
-            <button>Go</button>
+            <button>Design</button>
         </motion.div> 
       </motion.div>
     </motion.div>

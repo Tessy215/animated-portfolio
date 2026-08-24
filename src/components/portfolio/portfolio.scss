@@ -47,9 +47,12 @@
             
 
             .imageContainer{
-                flex: 1;
-                height: 50%;
-                padding-top: 20px;
+                flex: 1.5;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                // height: 50%;
+                // padding-top: 20px;
 
                 @include mobile{
                     width: 170%;
@@ -58,8 +61,10 @@
 
                 img{
                     width: 100%;
-                    height: 100%;
-                    object-fit: cover; 
+                    height: auto;
+                    max-height: 500px;
+                    object-fit: contain; 
+        
 
                     @include mobile{
                         object-fit: contain;
@@ -88,7 +93,7 @@
 
                 p{
                     color: gray;
-                    font-size: 13px;
+                    font-size: 16px;
                     
                     @include mobile{
                         font-size: 18px;
@@ -99,9 +104,13 @@
                    background-color: orange;
                    border: none;
                    border-radius: 10px;
-                   padding: 8px;
+                   padding: 10px;
                    width: 200px;
                    cursor: pointer; 
+                   transition: 0.3s;
+                }
+                &:hover{
+                    transform: translateY(-2px);
                 }
             }
         }

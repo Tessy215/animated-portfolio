@@ -40,30 +40,54 @@ const sliderVariants = {
 
 const Hero = () => {
     return (
-        <div className="hero">
-            <div className="wrapper">
-                <motion.div 
-                className="textContainer" 
-                variants={textVariants}
-                initial="initial"
-                animate="animate"
-                >
-                    <motion.h2 variants={textVariants}>Teslim Bello</motion.h2>
-                    <motion.h1 variants={textVariants}>Web developer and UI designer</motion.h1>
-                    <motion.div variants={textVariants} className="buttons">
-                        <motion.button variants={textVariants}>See the latest works</motion.button>
-                        <motion.button variants={textVariants}>Contact Me</motion.button>
-                    </motion.div>
-                    <motion.img  variants={textVariants} animate="scrollButton" src="/scroll.png" alt=""/>
-                </motion.div>
-            </div>
-            <motion.div className="slidingTextContainer" variants={sliderVariants} initial="initial" animate="animate">
-                A Passionate Web Designer
+      <div className="hero">
+        <div className="wrapper">
+          <motion.div
+            className="textContainer"
+            variants={textVariants}
+            initial="initial"
+            animate="animate"
+          >
+            <motion.h2 variants={textVariants}>Teslim Bello</motion.h2>
+            <motion.h1 variants={textVariants}>Frontend Developer</motion.h1>
+            <motion.p variants={textVariants}>
+              I build responsive, accessible, and interactive web applications using React and
+              modern frontend technologies.
+            </motion.p>
+            <motion.div
+              variants={textVariants}
+              className="buttons"
+            >
+              <motion.a variants={textVariants} href="#Portfolio">
+                View Projects
+              </motion.a>
+              <motion.a variants={textVariants} href="#Contact">
+                Contact Me
+              </motion.a>
             </motion.div>
-            <div className="imgContainer">
-                <img src="/hero.png" alt="" />
-            </div>
+            <motion.img
+              variants={textVariants}
+              animate="scrollButton"
+              src="/scroll.png"
+              alt=""
+            />
+          </motion.div>
         </div>
+        <motion.div
+          className="slidingTextContainer"
+          variants={sliderVariants}
+          initial="initial"
+          animate="animate"
+        >
+          REACT • JAVASCRIPT • FRONTEND • UI/UX
+        </motion.div>
+        <div className="imgContainer">
+          <img
+            src="/teslim.png"
+            alt=""
+          />
+        </div>
+      </div>
     )
 }
 
