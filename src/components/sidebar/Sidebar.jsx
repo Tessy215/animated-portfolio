@@ -1,8 +1,8 @@
-import Links from "./links/links";
+import Links from "./links/Links";
 import {motion} from "framer-motion";
 import { useState } from "react";
 import "./sidebar.scss"
-import ToggleButton from "./toggleButton/toggleButton";
+import ToggleButton from "./toggleButton/ToggleButton";
 const variants = {
     open:{
       clipPath: "circle(1200px at 50px 50px)",
