@@ -68,7 +68,7 @@ const Hero = () => {
             <motion.img
               variants={textVariants}
               animate="scrollButton"
-              src="/scroll.png"
+              src="/scroll.webp"
               alt=""
             />
           </motion.div>
@@ -83,8 +83,8 @@ const Hero = () => {
         </motion.div>
         <div className="imgContainer">
           <img
-            src="/teslim.png"
-            alt=""
+            src="/teslim.webp"
+            alt="Teslim Bello"
           />
         </div>
       </div>

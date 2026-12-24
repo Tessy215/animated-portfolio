@@ -6,28 +6,28 @@ const items = [
     {
         id:1,
         title:"AI-Tutor System",
-        img:"../public/Ai-tutor.png",
+        img:"/Ai-tutor.webp",
         desc:"A personalized learning platform that uses AI-driven recommendations to help students manage academic tasks, track progress, and improve their learning.",
         link:"https://ai-tutoring-system.netlify.app/"
     },
     {
       id:2,
       title:"Task Manager",
-      img:"../public/task.png",
+      img:"/task.webp",
       desc:"A responsive task management application that allows users to create, organize, track, and complete tasks efficiently.",
       link: "https://github.com/Tessy215/Task"
   },
   {
     id:3,
     title:"Portfolio Website",
-    img:"../public/portfolio.png",
-    desc:"A responsive personal portfolio website showcasing my projects, skills, experience, and frontend development work.",
+    img:"/koya.webp",
+    desc:"A full-stack clinic appointment booking system that allows patients to view available doctors, select appointment slots, and book visits online.",
     link: "#"
 },
 {
   id:4,
   title:"Travel Landing",
-  img:"../public/soulTravel.png",
+  img:"/soulTravel.webp",
   desc:"A modern and responsive landing page designed to showcase travel destinations, booking features, and user-focused UI design.",
   link: "https://github.com/Tessy215/landing-page"
 },
@@ -84,7 +84,7 @@ export const Portfolio = () => {
         <motion.div style={{scaleX}} className="progressBar"></motion.div>
       </div>
       {items.map(item=>(
-        <Single item={item} key= {item}/>
+        <Single item={item} key= {item.id}/>
       ))}
     </div>
   )
